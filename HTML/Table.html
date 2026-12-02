@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables</title>
+</head>
+<body>
+    <table border = "">
+        <!--caption: for table heading-->
+        <caption>This is my table data</caption>
+
+        <!--colgroup: to do edits in columns-->
+        <colgroup>
+            <!--span : attribute for col-->
+            <col span = "2" style = "background-color:rgb(228, 255, 224)">
+            <col span = "2" style = "background-color:rgb(255, 243, 224)">
+        </colgroup>
+
+        <!--thead: table header-->
+        <thead>
+        <!-- tr: table row-->
+         <tr>
+            <!--th : table heading for column heading-->
+            <th>col1</th>
+            <th>col2</th>
+            <th>col3</th>
+            <th>col4</th>
+         </tr>
+        </thead>
+
+        <!--tbody: table body-->
+        <tbody>
+            <tr>
+            <!--td : table data-->
+
+            <!--colspan: attribute to add columns-->
+            <td colspan="2">1</td>
+            <td rowspan ="2">2</td>
+            <td>3</td>
+            <td>4</td>
+         </tr>
+         <tr>
+            <td>5</td>
+            <td>6</td>
+            <td>7</td>
+            <td>8</td>
+         </tr>
+         <tr>
+            <td>9</td>
+            <td>10</td>
+            <td>11</td>
+            <td>12</td>
+         </tr>
+         <tr>
+            <td>13</td>
+            <td>14</td>
+            <td>15</td>
+            <td>16</td>
+         </tr>
+        </tbody>
+
+        <!--tfoot: table footer-->
+        <tfoot>
+            <tr>
+            <td>A</td>
+            <td>B</td>
+            <td>C</td>
+            <td>D</td>
+         </tr>
+        </tfoot>
+         
+    </table>
+    
+</body>
+</html>
