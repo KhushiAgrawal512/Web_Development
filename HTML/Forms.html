@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms in html</title>
+</head>
+<body>
+    <h2>Forms in HTML:</h2>
+    <form action="AddingImage.html">
+     <label for="fname">First name:</label>
+     <input type="text" id="fname" minlength="5" maxlength="12" required>
+     <label for="lname">Last name:</label>
+     <input type="text" id="lname">
+
+     <br><br>
+     <label for="">Gender:</label>
+     <input type="text" placeholder="enter your gender" disabled>
+
+     <br><br>
+     <label for="">Designation:</label>
+     <input type="text" value="Student">
+
+     <br><br>
+     <label for="">Age:</label>
+     <input type="number">
+
+     <br><br>
+     <label for="">Email:</label>
+     <input type="email">
+
+     <br><br>
+     <label for="">DOB:</label>
+     <input type="date">
+
+     <br><br>
+     <label for="">Password:</label>
+     <input type="password">
+
+     <br><br>
+     <p>Enter your top size:</p>
+     <input type="radio" id="small">
+     <label for="small">Small size</label>
+     <input type="radio" id="medium" checked>
+     <label for="medium">Medium size</label>
+     <input type="radio" id="large">
+     <label for="large">Large size</label>
+
+     <br><br>
+     <p>Enter your known languages:</p>
+     <input type="checkbox" id="eng">
+     <label for="eng">English</label>
+     <input type="checkbox" id="hin">
+     <label for="hin">Hindi</label>
+     <input type="checkbox" id="tel">
+     <label for="tel">Telugu</label>
+     <input type="checkbox" id="pun">
+     <label for="pun">Punjabi</label>
+
+     <br><br><br>
+     <label for="color">Enter your top color:</label>
+     <input type="color" id="color">
+
+     <br><br>
+     <label for="payoption">Select pay option:</label>
+     <select id="payoption">
+     <option value=""></option>
+     <option value="Bhim">Bhim</option>
+     <option value="Paytm">Paytm</option>
+     <option value="COD">COD</option>
+     <option value="UPI">UPI</option>
+     </select>
+
+    <br><br>
+    <label for="cmts">Please provide your feedback:</label>
+    <textarea id="cmts" rows="15" cols="70" 
+    placeholder="Please type your valuable feedback."></textarea>
+
+    <br><br>
+    <input type="Reset">
+    <input type="Submit">
+
+    </form>
+    
+</body>
+</html>
